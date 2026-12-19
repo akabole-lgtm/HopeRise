@@ -1,0 +1,2 @@
+# HopeRise
+A motivational app
